@@ -11,7 +11,7 @@ git clone https://github.com/makkacprzak/rastfetch.git && cd rastfetch
 2) Install Rust and Cargo with your package manager
 3) Build using
 ```bash
-cargo buld --release && cd target/release
+cargo build --release && cd target/release
 ```
 4) (Optional) Make a symlink to folder on PATH, for example
 ```bash
